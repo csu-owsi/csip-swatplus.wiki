@@ -5,7 +5,7 @@
  - each array element is a file name or a file name pattern 
  - a file could be any input or output file for the model run.
  
-```
+```json
  "metainfo" : {
      ...
      "files" : ["hru_*_yr.txt"],
