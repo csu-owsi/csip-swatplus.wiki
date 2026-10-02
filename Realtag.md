@@ -2,7 +2,7 @@ The SWAT+ services are configured to use a specific version of the executable th
 
 Example:
 
-```
+```json
   ...
   {
       "name": "reltag",
