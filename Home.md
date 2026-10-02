@@ -1,4 +1,4 @@
-- [ZZ coefficients in for tillage mixing](zz.md)
+- [ZZ coefficients in for tillage mixing](carb_coefs.cbn)
 - [Service reltag parameter to use a specific model executable](reltag.md)
 - [Soil Test Parameter](soiltest.md)
 - [Parameter for Calibration (4.0)](calparam.md)
